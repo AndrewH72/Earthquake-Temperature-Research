@@ -1,0 +1,169 @@
+# CHI-SQR IN TABLE
+# BAR PLOT, SCATTER PLOT
+
+```{r}
+# Load data in.
+earthquakeData = read.csv("/Users/andrewhsu/Projects/School/STAT445/Research/data/earthquakeData.csv")
+cityTempData = read.csv("/Users/andrewhsu/Projects/School/STAT445/Research/data/climateChangeData/GlobalLandTemperaturesByCity.csv")
+```
+
+```{r}
+# Create copies of the data, so the original data set isn't affected.
+earthquakes = earthquakeData
+cityTemp = cityTempData
+
+# Reformatted the date, so it would match in both data sets.
+earthquakes$Date = as.Date(earthquakes$Date, format="%m/%d/%Y")
+
+# Reformatted longitude and latitude, so it would match in both data sets.
+cityTemp$Latitude = as.numeric(gsub("[NS]", "", cityTempData$Latitude))
+cityTemp$Latitude[grepl("S", cityTempData$Latitude)] = -cityTemp$Latitude[grepl("S", cityTempData$Latitude)]
+
+cityTemp$Longitude = as.numeric(gsub("[EW]", "", cityTempData$Longitude))
+cityTemp$Longitude[grepl("W", cityTempData$Longitude)] = -cityTemp$Longitude[grepl("W", cityTempData$Longitude)]
+
+# Changing cityTemp's "dt" to "Date", so it would match in both data sets.
+colnames(cityTemp)[1] = "Date"
+```
+
+```{r}
+# Merge data sets.
+earthquakesAndCityTemp = merge(earthquakes, cityTemp, by="Date", all=FALSE)
+
+# Removed observations that had two different locations. Different locations were observations that had a difference of longitude and latitude greater than 1.
+earthquakesAndCityTemp = earthquakesAndCityTemp[which(abs(earthquakesAndCityTemp$Latitude.x - earthquakesAndCityTemp$Latitude.y) < 1 & abs(earthquakesAndCityTemp$Longitude.x - earthquakesAndCityTemp$Longitude.y) < 500), ]
+
+# Removed observations that weren't in the Ring of Fire.
+earthquakesAndCityTemp = earthquakesAndCityTemp[which(earthquakesAndCityTemp$Country %in% c("Taiwan", "Japan", "Philippines", "Indonesia", "Mexico", "United States", "Russia", "Canada", "Peru", "Chile", "Bolivia", "Nicaragua")), ]
+
+write.csv(earthquakesAndCityTemp, file="data/earthquakesAndCityTemp.csv", row.names=FALSE)
+```
+
+
+```{r}
+# Only get the first occurence of cities in earthquakesAndCityTemp.
+earthquakesAndCityTemp[!duplicated(earthquakesAndCityTemp$City),]
+write.csv(earthquakesAndCityTemp[!duplicated(earthquakesAndCityTemp$City),], file="data/uniqueCitieswithEarthquakes.csv", row.names=FALSE)
+```
+
+
+```{r}
+# Merging dataset with specified cities.
+library(readxl)
+
+bufferWithCitiesFilt = read.csv("/Users/andrewhsu/Projects/School/STAT445/Research/data/buffer_w_2morecities_filt(1232025).csv")
+cityTempData = read.csv("/Users/andrewhsu/Projects/School/STAT445/Research/data/climateChangeData/GlobalLandTemperaturesByCity.csv")
+
+bufferCities = bufferWithCitiesFilt
+cityTemp = cityTempData
+
+bufferCities$Date = as.Date(bufferCities$Date, format="%m/%d/%Y")
+cityCountry = data.frame(do.call("rbind", strsplit(bufferCities$City, ", ", fixed=TRUE)))
+bufferCities$City = cityCountry$X1
+bufferCities$Country = cityCountry$X2
+
+bufferCities[bufferCities$City == "Los Angeles",]$Country = "United States"
+bufferCities[bufferCities$City == "Portland",]$Country = "United States"
+bufferCities[bufferCities$City == "Anchorage",]$Country = "United States"
+bufferCities[bufferCities$City == "Valparaiso",]$Country = "Chile"
+bufferCities[bufferCities$City == "Hitachi",]$Country = "Japan"
+bufferCities[bufferCities$City == "Asahikawa + Kitami",]$City = "Kitami"
+
+cityTemp$dt = as.Date(cityTemp$dt)
+
+# Reformatted longitude and latitude, so it would match in both data sets.
+cityTemp$Latitude = as.numeric(gsub("[NS]", "", cityTempData$Latitude))
+cityTemp$Latitude[grepl("S", cityTempData$Latitude)] = -cityTemp$Latitude[grepl("S", cityTempData$Latitude)]
+
+cityTemp$Longitude = as.numeric(gsub("[EW]", "", cityTempData$Longitude))
+cityTemp$Longitude[grepl("W", cityTempData$Longitude)] = -cityTemp$Longitude[grepl("W", cityTempData$Longitude)]
+
+colnames(cityTemp)[1] = "Date"
+
+# Weather data associated with each city.
+weatherDataPerCity = merge(bufferCities, cityTemp, by=c("City", "Country"))
+write.csv(weatherDataPerCity, file="/Users/andrewhsu/Projects/School/STAT445/Research/data/weatherDataPerCity.csv", row.names=FALSE)
+```
+
+```{r}
+# Final Dataset
+weatherDataPerCity$Time_Difference = abs(weatherDataPerCity$Date.x - weatherDataPerCity$Date.y)
+weatherDataPerCityLessThan365 = weatherDataPerCity[weatherDataPerCity$Time_Difference < 365,]
+weatherDataPerCityLessThan365 = weatherDataPerCityLessThan365[order(weatherDataPerCityLessThan365$Time_Difference),]
+weatherDataPerCityLessThan365 = weatherDataPerCityLessThan365[!duplicated(weatherDataPerCityLessThan365$Date.x),]
+weatherDataPerCityLessThan365 = weatherDataPerCityLessThan365[!weatherDataPerCityLessThan365$Time_Difference > 100,]
+weatherDataPerCityLessThan365$Year = as.numeric(format(as.Date(weatherDataPerCityLessThan365$Date.x, format="%d%m%Y"), "%Y"))
+weatherDataPerCityLessThan365 = weatherDataPerCityLessThan365[!is.na(weatherDataPerCityLessThan365$AverageTemperature),]
+
+write.csv(weatherDataPerCityLessThan365, file="/Users/andrewhsu/Projects/School/STAT445/Research/data/finalData.csv", row.names=FALSE)
+```
+
+
+```{r}
+# Plots
+hitachi = weatherDataPerCityLessThan365[weatherDataPerCityLessThan365$City == "Hitachi",]
+valparaiso = weatherDataPerCityLessThan365[weatherDataPerCityLessThan365$City == "Valparaiso",]
+sansalvador = weatherDataPerCityLessThan365[weatherDataPerCityLessThan365$City == "San Salvador",]
+
+
+hitachiByTemp = unname(unlist(by(hitachi, hitachi$Year, function(x) mean(x$AverageTemperature))))
+valparaisoByTemp = unname(unlist(by(valparaiso, valparaiso$Year, function(x) mean(x$AverageTemperature))))
+sansalvadorByTemp = unname(unlist(by(sansalvador, sansalvador$Year, function(x) mean(x$AverageTemperature))))
+
+png("/Users/andrewhsu/Projects/School/STAT445/Research/plots/yearVsTemp.png", width=800, height=600, res=100)
+par(mfrow=c(1,1))
+plot(sort(unique(hitachi$Year)), hitachiByTemp, type="l", col="red", ylim=c(0, 30), xlab="Year", ylab="Average Temperature", main="Year vs Average Temperature for Hitachi, Valparaiso, and San Salvador", cex.main=1, cex.lab=1.25)
+lines(sort(unique(valparaiso$Year)), valparaisoByTemp, col="blue")
+lines(sort(unique(sansalvador$Year)), sansalvadorByTemp, col="green")
+legend("bottomleft", legend=c("Hitachi", "Valparaiso", "San Salvador"), col=c("red", "blue", "green"), lty=1, cex=0.7)
+dev.off()
+
+png("/Users/andrewhsu/Projects/School/STAT445/Research/plots/yearVsFreq.png", width=800, height=600, res=100)
+par(mfrow=c(1, 3), mar=c(5, 5, 5, 5))
+hist(hitachi$Year, xlab="Year", ylab="Earthquake Frequency", main="Year vs Earthquake Frequency in Hitachi", cex.main=1, cex.lab=1.25, col="red")
+hist(valparaiso$Year, xlab="Year", ylab="Earthquake Frequency", main="Year vs Earthquake Frequency in Valparaiso", cex.main=1, cex.lab=1.25, col="blue")
+hist(sansalvador$Year, xlab="Year", ylab="Earthquake Frequency", main="Year vs Earthquake Frequency in San Salvador", cex.main=1, cex.lab=1.25, col="green")
+dev.off()
+
+png("/Users/andrewhsu/Projects/School/STAT445/Research/plots/tempVsMag.png", width=800, height=600, res=100)
+par(mfrow=c(1,1))
+plot(hitachi$AverageTemperature, hitachi$Magnitude, xlab="Average Temperature", ylab="Earthquake Magnitude", main="Average Temperature vs Earthquake Magnitude for Hitachi, Valparaiso, and San Salvador", pch=19, col="red", cex.main=1, cex.lab=1.25)
+points(valparaiso$AverageTemperature, valparaiso$Magnitude, pch=17, col="blue")
+points(sansalvador$AverageTemperature, sansalvador$Magnitude, pch=15, col="green")
+legend("topleft", legend=c("Hitachi", "Valparaiso", "San Salvador"), col=c("red", "blue", "green"), pch=c(19, 17, 15), cex=0.8)
+dev.off()
+       
+png("/Users/andrewhsu/Projects/School/STAT445/Research/plots/tempVsFreq.png", width=800, height=600, res=100)
+par(mfrow=c(1, 3), mar=c(5, 5, 5, 5))
+hist(hitachi$AverageTemperature, xlab="Average Temperature", ylab="Earthquake Frequency", main="Average Temperature vs Earthquake Frequency in Hitachi", cex.main=0.75, cex.lab=1.25, col="red")
+hist(valparaiso$AverageTemperature, xlab="Average Temperature", ylab="Earthquake Frequency", main="Average Temperature vs Earthquake Frequency in Valparaiso", cex.main=0.75, cex.lab=1.25, col="blue")
+hist(sansalvador$AverageTemperature, xlab="Average Temperature", ylab="Earthquake Frequency", main="Average Temperature vs Earthquake Frequency in San Salvador", cex.main=0.75, cex.lab=1.25, col="green")
+dev.off()
+```
+
+
+```{r}
+# Chi-Square Test
+hitachiChiSqrTempFreq = chisq.test(table(hitachi$AverageTemperature))
+valparaisoChiSqrTempFreq = chisq.test(table(valparaiso$AverageTemperature))
+sanSalvadorChiSqrTempFreq = chisq.test(table(sansalvador$AverageTemperature))
+
+hitachiChiSqrTempMag = chisq.test(table(hitachi$AverageTemperature, hitachi$Magnitude))
+valparaisoChiSqrTempMag = chisq.test(table(valparaiso$AverageTemperature, valparaiso$Magnitude))
+sanSalvadorChiSqrTempMag = chisq.test(table(sansalvador$AverageTemperature, sansalvador$Magnitude))
+
+chiSqrTableTempFreq = data.frame(
+    X_Squared = c(hitachiChiSqrTempFreq$statistic, valparaisoChiSqrTempFreq$statistic, sanSalvadorChiSqrTempFreq$statistic),
+    DF = c(hitachiChiSqrTempFreq$parameter, valparaisoChiSqrTempFreq$parameter, sanSalvadorChiSqrTempFreq$parameter),
+    P_Value = c(hitachiChiSqrTempFreq$p.value, valparaisoChiSqrTempFreq$p.value, sanSalvadorChiSqrTempFreq$p.value)
+)
+chiSqrTableTempFreq$Significant = chiSqrTableTempFreq$P_Value < 0.05
+
+chiSqrTableTempMag = data.frame(
+    X_Squared = c(hitachiChiSqrTempMag$statistic, valparaisoChiSqrTempMag$statistic, sanSalvadorChiSqrTempMag$statistic),
+    DF = c(hitachiChiSqrTempMag$parameter, valparaisoChiSqrTempMag$parameter, sanSalvadorChiSqrTempMag$parameter),
+    P_Value = c(hitachiChiSqrTempMag$p.value, valparaisoChiSqrTempMag$p.value, sanSalvadorChiSqrTempMag$p.value)
+)
+chiSqrTableTempMag$Significant = chiSqrTableTempMag$P_Value < 0.05
+```
+```

@@ -1,0 +1,339 @@
+Date,Time,Latitude,Longitude,City,Type,Depth,Depth_Erro,Depth_Seis,Magnitude,Magnitude_,Magnitude1,Magnitud_1,Azimuthal_,Horizontal,Horizont_1,Root_Mean_,ID,Source,Location_S,Magnitud_2,Status
+5/20/1986,21:57:06,-7.305,106.492,"Depok, Indonesia",Earthquake,60.9,7.1, ,5.5,MW, , , , , ,1.1,USP0002U85,US,US,HRV,Reviewed
+2/10/1982,16:17:52,-6.863,106.936,"Depok, Indonesia",Earthquake,39.8,7.4, ,5.5,MB, ,6, , , ,1.2,USP0001JJP,US,US,US,Reviewed
+10/9/1985,1:15:05,-6.791,107.082,"Depok, Indonesia",Earthquake,153.8, , ,6.5,MW, , , , , ,1.3,USP0002KM5,US,US,HRV,Reviewed
+11/1/2012,14:12:02,-6.762,107.529,"Depok, Indonesia",Earthquake,142.1,3.7,271,5.7,MWW, , ,23.8, , ,1.08,USP000JUW5,US,US,US,Reviewed
+2/9/1975,4:45:24,-6.686,106.677,"Depok, Indonesia",Earthquake,27, , ,5.6,MS, , , , , , ,USP00009UT,US,US,US,Reviewed
+9/10/1977,13:39:02,-6.572,107.088,"Depok, Indonesia",Earthquake,105, , ,5.9,MB, , , , , , ,USP0000QJY,US,US,US,Reviewed
+5/17/1974,20:55:11,-6.513,106.837,"Depok, Indonesia",Earthquake,131, , ,6,MB, , , , , , ,USP00006DW,US,US,US,Reviewed
+5/7/1979,12:52:06,-6.311,105.957,"Depok, Indonesia",Earthquake,117, , ,5.9,MB, , , , , , ,USP00010GD,US,US,US,Reviewed
+8/8/2007,17:04:58,-5.926,107.681,"Depok, Indonesia",Earthquake,291.2,2.9,531,6.1,MB, ,116,32.1, , ,1.05,USP000FJ6J,US,US,US,Reviewed
+8/8/2007,17:05:05,-5.859,107.419,"Depok, Indonesia",Earthquake,280, ,228,7.5,MWC, , ,30.7, , ,1.13,USP000FJ6K,US,US,GCMT,Reviewed
+2/2/2001,8:10:41,12.819,-88.969,"San Salvador, El Salvador",Earthquake,54.4, ,249,5.7,MWC, , , , , ,1.17,USP000A8WJ,US,US,HRV,Reviewed
+1/25/2001,10:28:52,12.907,-88.879,"San Salvador, El Salvador",Earthquake,33, ,172,5.6,MWC, , , , , ,1.27,USP000A8CN,US,US,HRV,Reviewed
+1/16/2001,10:58:17,12.985,-88.697,"San Salvador, El Salvador",Earthquake,62.6, ,258,5.7,MWC, , , , , ,1.2,USP000A7SU,US,US,HRV,Reviewed
+9/18/2001,14:51:04,12.99,-88.761,"San Salvador, El Salvador",Earthquake,62, ,134,5.5,MWC, , , , , ,1.07,USP000APDY,US,US,HRV,Reviewed
+12/20/2010,17:21:26,12.995,-88.64,"San Salvador, El Salvador",Earthquake,72.3, ,384,5.7,MWB, , ,33.3, , ,1.22,USP000HR7G,US,US,US,Reviewed
+1/16/2001,8:22:10,13.017,-88.596,"San Salvador, El Salvador",Earthquake,44, ,220,5.7,MWC, , , , , ,1.23,USP000A7SP,US,US,HRV,Reviewed
+1/13/2001,17:33:32,13.049,-88.66,"San Salvador, El Salvador",Earthquake,60, ,427,7.7,MWC, , , , , ,1.13,USP000A7M5,US,US,HRV,Reviewed
+11/15/2008,23:03:17,13.05,-88.75,"San Salvador, El Salvador",Earthquake,48, ,311,5.8,MWC, , ,37, , ,1.33,USP000GNSV,US,US,GCMT,Reviewed
+11/19/1972,4:35:26,13.061,-88.601,"San Salvador, El Salvador",Earthquake,70.7, , ,5.7,MW, , , , , , ,ISCGEM767495,ISCGEM,ISCGEM,ISCGEM,Automatic
+2/17/2001,1:17:31,13.062,-88.909,"San Salvador, El Salvador",Earthquake,33, ,148,5.5,MWC, , , , , ,1.33,USP000A9S2,US,US,HRV,Reviewed
+8/2/1986,17:49:26,13.073,-88.806,"San Salvador, El Salvador",Earthquake,80,4.7, ,5.6,MW, , , , , ,1,USP0002WTW,US,US,HRV,Reviewed
+7/22/1996,8:30:21,13.076,-88.723,"San Salvador, El Salvador",Earthquake,61.1, , ,5.6,MWC, , , , , ,1.1,USP0007MDE,US,US,HRV,Reviewed
+1/15/2001,12:20:10,13.076,-88.58,"San Salvador, El Salvador",Earthquake,74.6, ,168,5.8,MWC, , , , , ,1.12,USP000A7QW,US,US,HRV,Reviewed
+3/29/2001,6:54:28,13.082,-88.939,"San Salvador, El Salvador",Earthquake,33, ,180,5.8,MWC, , , , , ,1.15,USP000AC5V,US,US,HRV,Reviewed
+11/27/2015,11:46:27,13.0906,-88.9476,"San Salvador, El Salvador",Earthquake,52,1.9, ,5.6,MWW, , ,43,0.653,6.3,1.07,US100041Q5,US,US,US,Reviewed
+1/14/2001,22:41:29,13.118,-88.594,"San Salvador, El Salvador",Earthquake,48.8, ,246,5.7,MWC, , , , , ,1.07,USP000A7PP,US,US,HRV,Reviewed
+12/13/2013,4:45:11,13.1334,-89.0898,"San Salvador, El Salvador",Earthquake,67.59,3.6, ,5.6,MWB,0.061, ,41,0.567, ,0.95,USC000LJV7,US,US,US,Reviewed
+3/16/2001,0:01:18,13.144,-88.699,"San Salvador, El Salvador",Earthquake,48.9, ,297,5.9,MWC, , , , , ,1.24,USP000ABG2,US,US,HRV,Reviewed
+12/6/1978,11:53:34,13.145,-89.635,"San Salvador, El Salvador",Earthquake,33, , ,5.9,MS, , , , , , ,USP0000XSM,US,US,US,Reviewed
+8/15/2012,23:45:52,13.148,-89.215,"San Salvador, El Salvador",Earthquake,56, ,475,5.5,MWB, , ,22.9, , ,1.25,USP000JQC7,US,US,US,Reviewed
+10/12/1985,20:29:21,13.154,-89.72,"San Salvador, El Salvador",Earthquake,41.8,4, ,5.8,MW, , , , , ,1.2,USP0002KR6,US,US,HRV,Reviewed
+1/15/2001,5:09:11,13.181,-88.792,"San Salvador, El Salvador",Earthquake,67.7, ,187,5.6,MWC, , , , , ,1.32,USP000A7QB,US,US,HRV,Reviewed
+2/7/2001,10:23:10,13.211,-88.941,"San Salvador, El Salvador",Earthquake,63.6, ,229,5.8,MWC, , , , , ,1.1,USP000A97J,US,US,HRV,Reviewed
+2/28/2001,18:50:13,13.283,-88.827,"San Salvador, El Salvador",Earthquake,65.3, ,179,6.1,MWB, , , , , ,0.99,USP000AAM7,US,US,US,Reviewed
+7/8/2013,2:52:43,13.29,-89.172,"San Salvador, El Salvador",Earthquake,55, ,110,5.7,MWW, , ,24, , ,1.52,USB000I8NX,US,US,US,Reviewed
+10/7/2005,17:43:02,13.295,-89.347,"San Salvador, El Salvador",Earthquake,49.7, ,247,5.7,MWB, , ,37, , ,1.13,USP000E11S,US,US,US,Reviewed
+6/19/1982,6:21:58,13.313,-89.339,"San Salvador, El Salvador",Earthquake,81.6,1.9, ,6.2,MB, ,71, , , ,1.2,USP0001N0H,US,US,US,Reviewed
+10/21/1986,21:09:36,13.326,-90.118,"San Salvador, El Salvador",Earthquake,44.7,5.4, ,5.7,MW, , , , , ,1.2,USP0002Z75,US,US,HRV,Reviewed
+10/14/1987,19:06:00,13.359,-89.624,"San Salvador, El Salvador",Earthquake,75.1,3.1, ,5.7,MW, , , , , ,1.1,USP000398Y,US,US,HRV,Reviewed
+11/20/2004,22:01:46,13.376,-90.056,"San Salvador, El Salvador",Earthquake,40.6, ,448,6.3,MWC, , ,29.9, , ,1.18,USP000D8UU,US,US,HRV,Reviewed
+12/13/2004,15:23:41,13.385,-89.37,"San Salvador, El Salvador",Earthquake,62.3, ,413,6,MWC, , ,21.8, , ,1.16,USP000DAMD,US,US,HRV,Reviewed
+6/21/1991,6:27:40,13.399,-89.618,"San Salvador, El Salvador",Earthquake,76.5,3.7, ,5.8,MW, , , , , ,1.1,USP0004T84,US,US,HRV,Reviewed
+6/4/1985,11:04:19,13.438,-89.879,"San Salvador, El Salvador",Earthquake,42.3,7.6, ,5.5,MW, , , , , ,1,USP0002FH3,US,US,HRV,Reviewed
+3/10/1985,19:33:13,13.454,-89.032,"San Salvador, El Salvador",Earthquake,76.7,3.9, ,5.8,MW, , , , , ,0.9,USP0002CQ6,US,US,HRV,Reviewed
+5/23/1992,10:30:36,13.479,-89.997,"San Salvador, El Salvador",Earthquake,75,2.9, ,6,MW, , , , , ,1.1,USP00057YT,US,US,HRV,Reviewed
+11/26/2009,19:08:11,13.514,-89.907,"San Salvador, El Salvador",Earthquake,56.8, ,435,5.9,MWB, , ,25.6, , ,1.48,USP000H4FA,US,US,US,Reviewed
+8/24/1997,0:59:52,13.549,-89.589,"San Salvador, El Salvador",Earthquake,139.1,8.7, ,5.6,MWC, , , , , ,1,USP00086N0,US,US,HRV,Reviewed
+5/8/2001,18:02:17,13.605,-88.795,"San Salvador, El Salvador",Earthquake,10, ,192,5.7,MWC, , , , , ,1.27,USP000AEMF,US,US,HRV,Reviewed
+2/13/2001,14:22:06,13.671,-88.938,"San Salvador, El Salvador",Earthquake,10, ,273,6.6,MWC, , , , , ,1.44,USP000A9JV,US,US,HRV,Reviewed
+5/3/1965,10:01:38,13.683,-89.07,"San Salvador, El Salvador",Earthquake,15, , ,5.9,MW, , , , , , ,ISCGEM856602,ISCGEM,ISCGEM,ISCGEM,Automatic
+1/18/2010,15:40:26,13.728,-90.132,"San Salvador, El Salvador",Earthquake,54.7, ,269,5.9,MWC, , ,47.3, , ,1.43,USP000H69Z,US,US,GCMT,Reviewed
+10/10/1986,17:49:24,13.827,-89.118,"San Salvador, El Salvador",Earthquake,7, , ,5.7,MW, , , , , ,1.2,USP0002YU9,US,US,HRV,Reviewed
+6/27/2012,6:31:00,13.834,-89.967,"San Salvador, El Salvador",Earthquake,132.6,4,556,5.7,MWW, , ,56.5, , ,1.07,USP000JN9S,US,US,US,Reviewed
+12/18/1997,15:02:00,13.84,-88.739,"San Salvador, El Salvador",Earthquake,182.1, , ,6.1,MWB, , , , , ,0.98,USP0008CV7,US,US,US,Reviewed
+11/9/1997,22:56:43,13.849,-88.808,"San Salvador, El Salvador",Earthquake,176.4,2.4, ,6.5,MWB, , , , , ,1.13,USP0008ACS,US,US,US,Reviewed
+9/13/1987,11:20:52,14.272,-89.979,"San Salvador, El Salvador",Earthquake,123.4,2.5, ,5.8,MW, , , , , ,1,USP00038C1,US,US,HRV,Reviewed
+5/15/1997,4:39:22,14.46,-89.775,"San Salvador, El Salvador",Earthquake,274.2, , ,5.5,MWC, , , , , ,0.85,USP00082B1,US,US,HRV,Reviewed
+9/29/1982,5:50:32,14.487,-89.121,"San Salvador, El Salvador",Earthquake,12, , ,5.5,MB, ,71, , , ,0.9,USP0001PWE,US,US,US,Reviewed
+12/9/1970,8:02:41,16.075,-99.531,"Acapulco, Mexico",Earthquake,10, , ,5.7,MW, , , , , , ,ISCGEM789013,ISCGEM,ISCGEM,ISCGEM,Automatic
+2/3/1968,5:36:18,16.578,-99.533,"Acapulco, Mexico",Earthquake,25, , ,5.8,MW, , , , , , ,ISCGEM825692,ISCGEM,ISCGEM,ISCGEM,Automatic
+5/2/1989,9:30:16,16.747,-99.343,"Acapulco, Mexico",Earthquake,10, , ,5.5,MW, , , , , ,1,USP0003USH,US,US,HRV,Reviewed
+4/25/1989,14:29:01,16.773,-99.328,"Acapulco, Mexico",Earthquake,19.2, , ,6.9,MW, , , , , ,1.2,USP0003UDB,US,US,PAR,Reviewed
+4/26/2011,11:07:27,16.851,-99.471,"Acapulco, Mexico",Earthquake,11, ,350,5.5,MWB, , ,75.3, , ,0.88,USP000J0MF,US,US,US,Reviewed
+8/21/2013,12:38:30,16.8784,-99.498,"Acapulco, Mexico",Earthquake,21,1.7, ,6.2,MWW, , ,45,0.755, ,1,USB000J83T,US,US,US,Reviewed
+7/12/1998,8:11:28,16.95,-100.29,"Acapulco, Mexico",Earthquake,33, , ,5.5,MWC, , , , , , ,GCMTB071298D,GCMT,GCMT,GCMT,Automatic
+7/12/1998,8:11:28,16.954,-100.295,"Acapulco, Mexico",Earthquake,33, , ,5.5,MWC, , , , , ,1.08,USP0008RC8,US,US,HRV,Reviewed
+11/23/2015,20:41:22,16.9762,-98.9116,"Acapulco, Mexico",Earthquake,34,1.1, ,5.6,MWW, , ,83,0.67,2.7,1.36,US100040IY,US,US,US,Reviewed
+4/18/2002,5:02:46,16.985,-100.865,"Acapulco, Mexico",Earthquake,24.9,3.4,292,6.8,MWC, , , , , ,1.13,USP000B2MV,US,US,HRV,Reviewed
+3/19/1978,1:39:14,17.026,-99.735,"Acapulco, Mexico",Earthquake,36, , ,6.4,MS, , , , , , ,USP0000TFE,US,US,US,Reviewed
+4/27/2009,16:46:29,17.032,-99.446,"Acapulco, Mexico",Earthquake,35, ,400,5.8,MWC, , ,44.5, , ,0.95,USP000GWMQ,US,US,US,Reviewed
+10/8/2001,3:39:18,17.044,-99.996,"Acapulco, Mexico",Earthquake,10, ,283,5.9,MWC, , , , , ,1.36,USP000AQEK,US,US,HRV,Reviewed
+12/9/1965,6:07:47,17.135,-100.126,"Acapulco, Mexico",Earthquake,35, , ,6.4,MW, , , , , , ,ISCGEM851606,ISCGEM,ISCGEM,ISCGEM,Automatic
+2/1/1976,11:14:57,17.172,-100.189,"Acapulco, Mexico",Earthquake,52, , ,5.7,MB, , , , , , ,USP0000EV3,US,US,US,Reviewed
+5/10/2014,7:36:01,17.2192,-100.8122,"Acapulco, Mexico",Earthquake,23,1.8, ,6,MWW, , ,47,0.548, ,1.3,USB000QGT2,US,US,US,Reviewed
+5/8/2014,17:00:15,17.2349,-100.7461,"Acapulco, Mexico",Earthquake,17.09,3, ,6.4,MWW, , ,55,0.494, ,1.12,USB000QEA2,US,US,US,Reviewed
+5/31/1990,7:35:27,17.26,-100.707,"Acapulco, Mexico",Earthquake,22.6, , ,6,MW, , , , , ,1,USP00049ZS,US,US,NC,Reviewed
+5/11/1990,23:43:50,17.282,-100.679,"Acapulco, Mexico",Earthquake,28, , ,5.6,MW, , , , , ,1.1,USP000496R,US,US,HRV,Reviewed
+4/13/2007,5:42:23,17.302,-100.198,"Acapulco, Mexico",Earthquake,34, ,487,6,MWB, , ,26.7, , ,1.02,USP000F9KC,US,US,US,Reviewed
+7/16/1973,18:12:58,17.323,-100.679,"Acapulco, Mexico",Earthquake,44, , ,5.7,MS, , , , , , ,USP00002R5,US,US,US,Reviewed
+2/22/1975,0:47:22,17.356,-100.482,"Acapulco, Mexico",Earthquake,40, , ,5.8,MS, , , , , , ,USP00009ZK,US,US,US,Reviewed
+6/7/1976,14:26:39,17.403,-100.635,"Acapulco, Mexico",Earthquake,45, , ,6.4,MS, , , , , , ,USP0000GS7,US,US,US,Reviewed
+7/14/1984,21:03:50,17.463,-99.601,"Acapulco, Mexico",Earthquake,64.7, , ,5.5,MW, , , , , ,1,USP00025RE,US,US,HRV,Reviewed
+7/2/1968,3:44:52,17.515,-100.273,"Acapulco, Mexico",Earthquake,57.9, , ,6.4,MW, , , , , , ,ISCGEM818550,ISCGEM,ISCGEM,ISCGEM,Automatic
+11/25/1973,4:24:47,33.82,135.451,"Akashi, Japan",Earthquake,51, , ,5.7,MB, , , , , , ,USP0000499,US,US,US,Reviewed
+11/25/1973,9:19:15,33.82,135.378,"Akashi, Japan",Earthquake,56, , ,5.7,MB, , , , , , ,USP000049D,US,US,US,Reviewed
+8/20/1999,20:33:11,34.024,135.405,"Akashi, Japan",Earthquake,65.5, , ,5.7,MWB, , , , , ,0.91,USP0009DDP,US,US,US,Reviewed
+10/1/1987,14:42:20,34.061,-118.079,"Los Angeles, California",Earthquake,8.881,0.023,0,5.9,MW, ,0,44.4, , ,0.178,CI731691,CI,CI,CI,Reviewed
+2/28/1990,23:43:36,34.14,-117.69,"Los Angeles, California",Earthquake,10, , ,5.7,MWC, , , , , , ,GCMTB022890B,GCMT,GCMT,GCMT,Automatic
+2/28/1990,23:43:37,34.144,-117.697,"Los Angeles, California",Earthquake,3.292,0.155,0,5.51,ML, ,14,30.9, , ,0.27,CI1053635,CI,CI,CI,Reviewed
+1/5/1985,15:45:38,34.16,135.557,"Akashi, Japan",Earthquake,74.1,1.5, ,5.7,MW, , , , , ,0.9,USP0002ARP,US,US,HRV,Reviewed
+1/17/1994,12:30:55,34.213,-118.537,"Los Angeles, California",Earthquake,18.202,0.403,0,6.7,MW, ,0,29.7, , ,0.31,CI3144585,CI,CI,CI,Reviewed
+6/28/1991,14:43:54,34.26,-118,"Los Angeles, California",Earthquake,11, , ,5.6,MWC, , , , , , ,GCMTB062891B,GCMT,GCMT,GCMT,Automatic
+6/28/1991,14:43:55,34.27,-117.993,"Los Angeles, California",Earthquake,8.049,0.304,0,5.8,MW, ,0,14.3, , ,0.264,CI2021449,CI,CI,CI,Reviewed
+1/17/1994,12:31:58,34.275,-118.493,"Los Angeles, California",Earthquake,5.317, ,0,5.89,ML, ,4,142.2,0.2557, ,0.494,CI3149646,CI,CI,CI,Reviewed
+1/17/1994,23:33:30,34.32,-118.7,"Los Angeles, California",Earthquake,0, , ,5.8,MWC, , , , , , ,GCMTB011794G,GCMT,GCMT,GCMT,Automatic
+1/17/1994,23:33:31,34.326,-118.698,"Los Angeles, California",Earthquake,9.083,0.84,0,5.58,ML, ,28,23.9, , ,0.317,CI3141273,CI,CI,CI,Reviewed
+4/12/2013,20:33:18,34.369,134.828,"Akashi, Japan",Earthquake,14, ,535,5.8,MWW, , ,13, , ,0.77,USB000G5YG,US,US,US,Reviewed
+2/9/1971,14:00:42,34.416,-118.37,"Los Angeles, California",Earthquake,8.95,6.837,0,6.6,MW, ,0,123.4, , ,0.249,CI3347678,CI,CI,CI,Reviewed
+2/9/1971,14:01:12,34.416,-118.37,"Los Angeles, California",Earthquake,6, ,0,5.8,MH, ,0,328.5,0.3136, ,0.324,CI3360255,CI,CI,CI,Reviewed
+2/9/1971,14:02:46,34.416,-118.37,"Los Angeles, California",Earthquake,6, ,0,5.8,MH, ,0,360,0.3136, ,0.005,CI3360245,CI,CI,CI,Reviewed
+1/16/1995,20:46:52,34.583,135.018,"Akashi, Japan",Earthquake,21.9, , ,6.9,MW, , , , , ,1,USP0006REW,US,US,HRV,Reviewed
+7/11/1992,18:14:16,35.21,-118.067,"Los Angeles, California",Earthquake,9.564,0.578,0,5.67,ML, ,15,28.2, , ,0.178,CI3041390,CI,CI,CI,Reviewed
+8/13/1967,20:06:52,35.388,135.43,"Akashi, Japan",Earthquake,364.3, , ,6.3,MW, , , , , , ,ISCGEM832232,ISCGEM,ISCGEM,ISCGEM,Automatic
+3/31/1980,7:32:32,35.448,135.473,"Akashi, Japan",Earthquake,359, , ,5.8,MB, , , , , , ,USP00016C8,US,US,US,Reviewed
+4/11/1990,20:51:12,35.474,135.451,"Akashi, Japan",Earthquake,362.3, , ,6.1,MW, , , , , ,0.8,USP00047TW,US,US,HRV,Reviewed
+1/15/1993,11:06:02,42.982,144.165,"Asahikawa + Kitami, Japan",Earthquake,112.3, , ,6.1,MB, ,113, , , ,0.9,USP0005KTH,US,US,US,Reviewed
+5/12/1999,17:59:22,43.032,143.835,"Asahikawa + Kitami, Japan",Earthquake,102.7, , ,6.2,MWC, , , , , ,0.8,USP00097V1,US,US,HRV,Reviewed
+10/9/1971,11:05:08,43.045,143.912,"Asahikawa + Kitami, Japan",Earthquake,115.3, , ,5.5,MW, , , , , , ,ISCGEM779167,ISCGEM,ISCGEM,ISCGEM,Automatic
+7/4/1967,23:42:14,43.136,142.67,"Asahikawa + Kitami, Japan",Earthquake,158.1, , ,5.7,MW, , , , , , ,ISCGEM832985,ISCGEM,ISCGEM,ISCGEM,Automatic
+1/2/1988,12:42:03,43.295,142.419,"Asahikawa + Kitami, Japan",Earthquake,177.1, , ,6,MB, ,94, , , ,0.9,USP0003BRB,US,US,US,Reviewed
+1/15/1993,11:06:06,43.3,143.691,"Asahikawa + Kitami, Japan",Earthquake,102.2, , ,7.6,MW, , , , , ,1.5,USP0005KTJ,US,US,HRV,Reviewed
+10/25/1991,10:39:01,43.301,144.351,"Asahikawa + Kitami, Japan",Earthquake,98.1, , ,5.5,MWB, , , , , ,0.8,USP0004YBG,US,US,US,Reviewed
+11/4/1967,14:46:03,43.502,144.261,"Asahikawa + Kitami, Japan",Earthquake,30, , ,5.6,MW, , , , , , ,ISCGEM829076,ISCGEM,ISCGEM,ISCGEM,Automatic
+11/4/1967,14:30:39,43.523,144.316,"Asahikawa + Kitami, Japan",Earthquake,30, , ,6.7,MW, , , , , , ,ISCGEM829073,ISCGEM,ISCGEM,ISCGEM,Automatic
+5/23/1995,10:01:28,43.655,141.736,"Asahikawa + Kitami, Japan",Earthquake,17.4, , ,5.6,MW, , , , , ,0.9,USP0006XW8,US,US,HRV,Reviewed
+7/1/2007,4:12:08,43.663,144.734,"Asahikawa + Kitami, Japan",Earthquake,130.4, ,525,5.8,MWB, , ,20.5, , ,0.71,USP000FF73,US,US,US,Reviewed
+10/21/2011,8:02:38,43.892,142.479,"Asahikawa + Kitami, Japan",Earthquake,187, ,674,6.1,MWW, , ,10.7, , ,0.74,USP000J9MZ,US,US,US,Reviewed
+12/14/2004,5:56:10,44.119,141.793,"Asahikawa + Kitami, Japan",Earthquake,10, ,494,5.8,MWB, , ,95.9, , ,0.91,USP000DANQ,US,US,US,Reviewed
+2/19/2003,5:01:40,44.149,141.799,"Asahikawa + Kitami, Japan",Earthquake,214.4, ,361,5.9,MWC, , , , , ,0.87,USP000BR06,US,US,HRV,Reviewed
+2/28/2001,18:54:33,47.149,-122.7266667,"Portland, Oregon",Earthquake,51.798,0.92,67,6.8,MD,0.03,0,31, ,0.517,0.2,UW10530748,UW,UW,UW,Reviewed
+4/29/1965,15:28:45,47.288,-122.406,"Portland, Oregon",Earthquake,64.7, , ,6.7,MW, , , , , , ,ISCGEM858143,ISCGEM,ISCGEM,ISCGEM,Automatic
+5/24/1995,11:02:13,61.007,-150.119,Anchorage,Earthquake,41.8, , ,5.6,MW, , , , , , ,USP0006XY2,US,AEI,HRV,Reviewed
+12/4/2012,1:42:48,61.237,-150.76,Anchorage,Earthquake,62.2, ,740,5.8,MWW, , ,30.3, , , ,USP000JWDW,US,AEIC,US,Reviewed
+12/30/1985,12:41:03,61.541,-150.34,Anchorage,Earthquake,62.1,2.2, ,5.5,MB, ,69, , , ,1,USP0002PKH,US,US,US,Reviewed
+10/7/1966,20:55:57,61.58,-150.126,Anchorage,Earthquake,55, , ,5.6,MW, , , , , , ,ISCGEMSUP842271,ISCGEMSUP,ISCGEM,ISCGEM,Automatic
+12/29/1974,18:25:01,61.597,-150.511,Anchorage,Earthquake,67, , ,5.6,MB, , , , , , ,USP00009A2,US,US,US,Reviewed
+1/1/1975,3:55:12,61.909,-149.738,Anchorage,Earthquake,66, , ,5.9,MB, , , , , , ,USP00009BD,US,US,US,Reviewed
+2/27/2010,8:31:59,-33.027,-72.439,Valparaiso,Earthquake,35, ,25,5.5,MB, ,6,132, , ,1.15,USP000H7T2,US,US,US,Reviewed
+3/9/1985,15:11:44,-33.702,-72.304,Valparaiso,Earthquake,33, , ,5.8,MS, ,1, , , ,1.2,USP0002CMG,US,US,US,Reviewed
+3/10/2010,12:20:59,-33.562,-72.298,Valparaiso,Earthquake,35, ,187,5.6,MWC, , ,33.9, , ,0.75,USP000H92Q,US,US,GCMT,Reviewed
+1/7/2001,10:18:20,-33.443,-72.233,Valparaiso,Earthquake,10, ,167,5.9,MWC, , , , , ,1.16,USP000A78U,US,US,HRV,Reviewed
+9/18/2015,9:10:45,-32.3681,-72.2292,Valparaiso,Earthquake,8,1.7, ,6.2,MWW, , ,48,0.821,4.4,0.95,US20003L5D,US,US,US,Reviewed
+3/13/1988,11:31:33,-33.673,-72.216,Valparaiso,Earthquake,41.2,10.6, ,5.9,MW, , , , , ,1.4,USP0003DX7,US,US,HRV,Reviewed
+7/5/1985,15:22:38,-33.441,-72.214,Valparaiso,Earthquake,33, , ,5.5,MW, , , , , ,1.2,USP0002GFB,US,US,HRV,Reviewed
+3/23/1985,14:37:00,-33.249,-72.201,Valparaiso,Earthquake,52.6,8.6, ,5.6,MW, , , , , ,1,USP0002D53,US,US,HRV,Reviewed
+5/14/1987,15:57:27,-33.73,-72.198,Valparaiso,Earthquake,31.2, , ,5.8,MS, ,3, , , ,1.2,USP0003504,US,US,US,Reviewed
+3/12/1985,8:23:17,-33.072,-72.187,Valparaiso,Earthquake,46.7,10.1, ,5.8,MW, , , , , ,1.1,USP0002CS5,US,US,HRV,Reviewed
+2/27/2010,10:10:15,-33.717,-72.163,Valparaiso,Earthquake,35, ,153,5.6,MB, ,73,33.4, , ,0.77,USP000H7U9,US,US,US,Reviewed
+7/6/1985,8:33:07,-33.397,-72.151,Valparaiso,Earthquake,40.2,8, ,5.5,MW, , , , , ,1.1,USP0002GGM,US,US,HRV,Reviewed
+2/27/2010,7:34:31,-33.821,-72.132,Valparaiso,Earthquake,35, ,105,5.5,MB, ,61,61.7, , ,0.79,USP000H7S7,US,US,US,Reviewed
+3/4/2010,1:59:49,-33.216,-72.125,Valparaiso,Earthquake,24.2, ,302,6,MWC, , ,76.7, , ,0.86,USP000H8NH,US,US,US,Reviewed
+7/11/1985,20:31:13,-32.981,-72.114,Valparaiso,Earthquake,28.5, , ,5.5,MW, , , , , ,1.3,USP0002GPY,US,US,HRV,Reviewed
+2/27/2010,7:05:06,-33.912,-72.107,Valparaiso,Earthquake,35, ,116,5.8,MB, ,52,40, , ,0.9,USP000H7RS,US,US,US,Reviewed
+4/2/1990,13:56:35,-32.672,-72.086,Valparaiso,Earthquake,40.8,6.9, ,5.7,MW, , , , , ,1.1,USP00047CN,US,US,HRV,Reviewed
+10/10/1998,4:12:09,-33.518,-72.078,Valparaiso,Earthquake,33, , ,5.7,MWC, , , , , ,0.97,USP0008W9P,US,US,HRV,Reviewed
+7/7/1985,11:25:12,-32.951,-72.072,Valparaiso,Earthquake,31.4, , ,6,MW, , , , , ,1,USP0002GJA,US,US,HRV,Reviewed
+9/19/2015,12:52:21,-32.3335,-72.0629,Valparaiso,Earthquake,18,1.8, ,6.2,MWW, , ,60,0.775,4.9,1.19,US20003LUW,US,US,US,Reviewed
+12/18/2008,21:50:28,-32.473,-72.051,Valparaiso,Earthquake,25, ,304,6,MWC, , ,25.4, , , ,USP000GQW3,US,GUC,US,Reviewed
+2/27/2010,6:47:24,-33.655,-72.033,Valparaiso,Earthquake,35, ,13,5.6,MB, ,6,150.7, , ,1.23,USP000H7RH,US,US,US,Reviewed
+5/18/1992,3:02:22,-33.594,-72.018,Valparaiso,Earthquake,29.5, , ,6.1,MW, , , , , ,1.2,USP00057JA,US,US,HRV,Reviewed
+3/4/1985,6:17:51,-33.142,-71.997,Valparaiso,Earthquake,33, , ,6.3,MS, ,1, , , ,1.1,USP0002CDM,US,US,US,Reviewed
+7/16/1993,21:21:26,-33.173,-71.994,Valparaiso,Earthquake,30.8, , ,5.7,MW, , , , , ,1.2,USP0005WJ4,US,US,HRV,Reviewed
+6/2/2003,2:52:12,-32.95,-71.969,Valparaiso,Earthquake,33, ,190,5.5,MWC, , ,42.4, , ,0.84,USP000BYSQ,US,US,HRV,Reviewed
+4/15/1985,4:41:51,-33.491,-71.96,Valparaiso,Earthquake,33, , ,5.6,MW, , , , , ,1.1,USP0002DTW,US,US,HRV,Reviewed
+3/4/2014,10:51:16,-33.6046,-71.957,Valparaiso,Earthquake,20,1.7, ,5.7,MWW, , ,41,1.007, ,0.82,USB000N0MP,US,US,US,Reviewed
+2/27/2010,10:30:36,-33.281,-71.955,Valparaiso,Earthquake,35, ,213,6,MB, ,96,33.2, , , ,USP000H7UF,US,GUC,US,Reviewed
+12/19/2008,9:36:05,-32.458,-71.949,Valparaiso,Earthquake,32.2, ,261,5.7,MWC, , ,40.7, , , ,USP000GQXV,US,GUC,GCMT,Reviewed
+11/21/1995,18:17:05,-33.234,-71.947,Valparaiso,Earthquake,41.9,5.7, ,5.7,MW, , , , , ,1.1,USP000777H,US,US,HRV,Reviewed
+2/27/2010,7:12:28,-33.878,-71.943,Valparaiso,Earthquake,35, ,291,6,MB, ,159,30, , ,1.02,USP000H7RU,US,US,US,Reviewed
+5/22/1992,1:20:40,-33.669,-71.942,Valparaiso,Earthquake,44.3,6.4, ,5.6,MW, , , , , ,1,USP00057V8,US,US,HRV,Reviewed
+7/28/1986,20:29:03,-33.282,-71.934,Valparaiso,Earthquake,40.7,9.5, ,5.7,MW, , , , , ,1.3,USP0002WN0,US,US,HRV,Reviewed
+3/4/1985,6:06:57,-33.825,-71.93,Valparaiso,Earthquake,33, , ,6.3,MW, , , , , ,0.8,USP0002CDJ,US,US,HRV,Reviewed
+3/4/1985,6:10:29,-33.223,-71.918,Valparaiso,Earthquake,33, , ,5.6,MB, ,16, , , ,1,USP0002CDK,US,US,US,Reviewed
+10/5/1973,5:45:27,-32.987,-71.916,Valparaiso,Earthquake,14, , ,6.5,MS, , , , , , ,USP00003PF,US,US,US,Reviewed
+12/4/1993,23:16:52,-33.838,-71.913,Valparaiso,Earthquake,50,4.4, ,5.6,MW, , , , , ,1,USP00064NV,US,US,HRV,Reviewed
+9/19/1970,6:37:29,-33.516,-71.908,Valparaiso,Earthquake,25, , ,5.7,MW, , , , , , ,ISCGEM792158,ISCGEM,ISCGEM,ISCGEM,Automatic
+4/26/1979,2:00:10,-33.821,-71.901,Valparaiso,Earthquake,38, , ,5.8,MS, , , , , , ,USP000109S,US,US,US,Reviewed
+3/23/1981,19:28:11,-33.661,-71.892,Valparaiso,Earthquake,46.3,2.6, ,6.2,MS, ,19, , , ,1,USP0001CUK,US,US,US,Reviewed
+3/7/1985,0:55:00,-32.878,-71.878,Valparaiso,Earthquake,55.8,10.1, ,5.5,MW, , , , , ,1,USP0002CJ0,US,US,HRV,Reviewed
+10/5/1973,7:07:34,-32.937,-71.877,Valparaiso,Earthquake,24, , ,5.6,MB, , , , , , ,USP00003PM,US,US,US,Reviewed
+3/3/1985,22:47:07,-33.135,-71.871,Valparaiso,Earthquake,33, , ,8,MW, , , , , ,1,USP0002CCZ,US,US,HRV,Reviewed
+11/21/2012,21:36:23,-33.939,-71.868,Valparaiso,Earthquake,18, ,483,5.9,MWW, , ,30.4, , ,0.85,USP000JVXM,US,US,US,Reviewed
+3/3/2010,19:58:30,-33.412,-71.868,Valparaiso,Earthquake,38.8,5.6,207,5.8,MWC, , ,76.6, , ,1.05,USP000H8MX,US,US,GCMT,Reviewed
+6/11/1985,11:12:29,-32.628,-71.86,Valparaiso,Earthquake,33, , ,5.5,MW, , , , , ,1.3,USP0002FRF,US,US,HRV,Reviewed
+9/22/1994,14:24:34,-32.24,-71.836,Valparaiso,Earthquake,26.9, , ,5.5,MW, , , , , ,0.9,USP0006JV6,US,US,HRV,Reviewed
+7/16/2011,0:26:13,-33.819,-71.832,Valparaiso,Earthquake,20, ,334,6,MWW, , ,39.8, , ,0.84,USP000J4ZZ,US,US,US,Reviewed
+2/27/2010,19:00:07,-33.422,-71.828,Valparaiso,Earthquake,31.1,5,384,6.2,MWC, , ,57.6, , ,1.01,USP000H7ZX,US,US,GCMT,Reviewed
+3/4/1985,19:03:07,-32.878,-71.818,Valparaiso,Earthquake,33, , ,6.2,MW, , , , , ,1.2,USP0002CEK,US,US,HRV,Reviewed
+2/27/2010,17:11:49,-33.99,-71.805,Valparaiso,Earthquake,35, ,272,5.5,MB, ,166,57.9, , ,0.76,USP000H7Z5,US,US,US,Reviewed
+9/14/2011,7:03:51,-32.696,-71.797,Valparaiso,Earthquake,37, ,339,5.8,MWW, , ,51.9, , , ,USP000J816,US,GUC,US,Reviewed
+3/4/1985,3:32:49,-32.925,-71.793,Valparaiso,Earthquake,33, , ,6.6,MS, ,3, , , ,1.1,USP0002CDG,US,US,US,Reviewed
+12/20/2007,3:06:56,-32.713,-71.788,Valparaiso,Earthquake,30.1, ,202,5.5,MWC, , ,65.8, , , ,USP000FUV0,US,GUC,GCMT,Reviewed
+7/11/1971,9:51:39,-32.287,-71.778,Valparaiso,Earthquake,35, , ,6.4,MW, , , , , , ,ISCGEM782093,ISCGEM,ISCGEM,ISCGEM,Automatic
+2/21/1985,18:53:11,-33.205,-71.768,Valparaiso,Earthquake,55.9,12.1, ,5.7,MW, , , , , ,1.2,USP0002C3G,US,US,HRV,Reviewed
+4/28/1985,1985-04-28T02:53:41.530Z,-32.998,-71.766,Valparaiso,Earthquake,33, , ,5.6,MW, , , , , ,1.3,USP0002E81,US,US,HRV,Reviewed
+9/27/2004,22:58:25,-32.688,-71.743,Valparaiso,Earthquake,32.9, ,224,5.5,MWC, , ,55.9, , , ,USP000D565,US,GUC,HRV,Reviewed
+3/3/1985,22:46:57,-33.107,-71.737,Valparaiso,Earthquake,33, , ,5.5,MB, ,13, , , ,1.1,USP0002CCY,US,US,US,Reviewed
+5/13/1972,15:19:38,-32.76,-71.736,Valparaiso,Earthquake,45, , ,5.6,MW, , , , , , ,ISCGEM773444,ISCGEM,ISCGEM,ISCGEM,Automatic
+3/16/2011,22:36:16,-32.564,-71.726,Valparaiso,Earthquake,32.7, ,269,5.5,MWC, , ,99.7, , , ,USP000HXK6,US,GUC,GCMT,Reviewed
+12/18/2008,21:19:28,-32.458,-71.726,Valparaiso,Earthquake,18, ,346,6.2,MWC, , ,37.9, , ,0.9,USP000GQVV,US,US,US,Reviewed
+7/17/1985,13:53:00,-32.76,-71.718,Valparaiso,Earthquake,33, , ,5.5,MW, , , , , ,1.4,USP0002GV7,US,US,HRV,Reviewed
+5/21/1988,14:28:40,-32.833,-71.704,Valparaiso,Earthquake,42.1,7.7, ,6.1,MW, , , , , ,1.2,USP0003G5Z,US,US,HRV,Reviewed
+12/15/2007,18:22:27,-32.689,-71.695,Valparaiso,Earthquake,25, ,251,5.9,MWB, , ,51.9, , ,0.98,USP000FUH6,US,US,US,Reviewed
+9/17/1994,12:22:15,-32.186,-71.68,Valparaiso,Earthquake,27.9, , ,5.7,MW, , , , , ,1,USP0006JKH,US,US,HRV,Reviewed
+2/22/1996,13:40:53,-33.672,-71.671,Valparaiso,Earthquake,43.3, , ,6,MWB, , , , , ,1.1,USP0007DPY,US,US,US,Reviewed
+3/4/1985,0:32:22,-33.207,-71.663,Valparaiso,Earthquake,33, , ,7.4,MW, , , , , ,1,USP0002CD3,US,US,HRV,Reviewed
+4/3/1985,13:06:20,-32.584,-71.656,Valparaiso,Earthquake,33, , ,6.2,MW, , , , , ,1,USP0002DE6,US,US,NC,Reviewed
+3/19/1985,4:01:08,-33.198,-71.653,Valparaiso,Earthquake,42.2,3.6, ,6.7,MW, , , , , ,1.2,USP0002D14,US,US,NC,Reviewed
+6/11/1980,14:21:19,-32.723,-71.645,Valparaiso,Earthquake,35, , ,5.5,MS, , , , , , ,USP000184W,US,US,US,Reviewed
+3/4/1985,0:27:46,-33.141,-71.627,Valparaiso,Earthquake,29, , ,5.5,MB, ,9, , , ,0.8,USP0002CD2,US,US,US,Reviewed
+7/31/1971,22:08:48,-32.513,-71.619,Valparaiso,Earthquake,35, , ,5.7,MW, , , , , , ,ISCGEM783067,ISCGEM,ISCGEM,ISCGEM,Automatic
+9/17/2015,12:14:35,-32.9149,-71.6064,Valparaiso,Earthquake,10,1.8, ,5.9,MWW, , ,54,0.11,5.7,1.17,US20003KKW,US,US,US,Reviewed
+9/26/1985,8:33:27,-33.623,-71.598,Valparaiso,Earthquake,47, , ,5.7,MS, ,1, , , ,1.1,USP0002K4W,US,US,US,Reviewed
+5/3/1992,3:40:41,-32.37,-71.59,Valparaiso,Earthquake,68.6,4.2, ,5.5,MW, , , , , ,1,USP00056US,US,US,HRV,Reviewed
+4/5/2014,2:22:39,-32.7997,-71.5803,Valparaiso,Earthquake,40.18,3.9, ,5.6,MWB,0.059,28,65,0.506, ,0.7,USC000P66R,US,US,US,Reviewed
+2/27/2010,8:13:15,-33.304,-71.579,Valparaiso,Earthquake,35, ,134,5.6,MB, ,90,138.6, , ,1.18,USP000H7SS,US,US,US,Reviewed
+9/11/1993,8:01:54,-32.51,-71.565,Valparaiso,Earthquake,29.1, , ,5.6,MS, ,2, , , ,1,USP000604R,US,US,US,Reviewed
+3/17/1985,10:41:38,-32.633,-71.551,Valparaiso,Earthquake,33, , ,6.7,MW, , , , , ,1.2,USP0002CZ9,US,US,NC,Reviewed
+2/27/2010,9:00:17,-33.443,-71.525,Valparaiso,Earthquake,35, ,141,5.6,MB, ,117,80.3, , ,1.33,USP000H7TF,US,US,US,Reviewed
+3/15/2001,13:02:42,-32.321,-71.492,Valparaiso,Earthquake,37, ,297,6,MWB, , , , , ,0.9,USP000ABF1,US,US,US,Reviewed
+10/5/1973,5:47:51,-32.518,-71.478,Valparaiso,Earthquake,33, , ,6.7,MS, , , , , , ,USP00003PG,US,US,US,Reviewed
+3/4/1985,0:11:45,-32.935,-71.477,Valparaiso,Earthquake,33, , ,5.9,MB, ,16, , , ,1,USP0002CD1,US,US,US,Reviewed
+10/11/1994,1:37:20,-32.1,-71.447,Valparaiso,Earthquake,47.1, , ,5.8,MWB, , , , , ,0.9,USP0006KXZ,US,US,US,Reviewed
+8/23/2014,22:32:23,-32.6953,-71.4416,Valparaiso,Earthquake,32,1.7, ,6.4,MWW, , ,30,0.454,4.9,0.88,USB000S5RC,US,US,US,Reviewed
+4/17/2012,3:50:16,-32.625,-71.365,Valparaiso,Earthquake,29, ,518,6.7,MWW, , ,26.9, , ,0.96,USP000JJ3U,US,US,US,Reviewed
+11/7/1981,3:29:51,-32.199,-71.336,Valparaiso,Earthquake,65.2,2.8, ,6.8,MS, ,23, , , ,1,USP0001GUN,US,US,US,Reviewed
+7/6/1979,2:01:16,-32.148,-71.321,Valparaiso,Earthquake,45, , ,5.7,MB, , , , , , ,USP00011QY,US,US,US,Reviewed
+7/29/1998,7:14:24,-32.312,-71.286,Valparaiso,Earthquake,51.1, , ,6.4,MWC, , , , , ,0.91,USP0008SB9,US,US,HRV,Reviewed
+3/4/1985,15:01:07,-33.842,-71.249,Valparaiso,Earthquake,40.1, , ,6.3,MW, , , , , ,1,USP0002CEC,US,US,HRV,Reviewed
+3/28/1965,16:33:16,-32.522,-71.233,Valparaiso,Earthquake,70, , ,7.4,MW, , , , , , ,ISCGEM858940,ISCGEM,ISCGEM,ISCGEM,Automatic
+3/3/1985,23:38:31,-32.738,-71.215,Valparaiso,Earthquake,33, , ,6.4,MS, ,1, , , ,1.3,USP0002CD0,US,US,US,Reviewed
+7/9/1971,3:03:20,-32.601,-71.076,Valparaiso,Earthquake,60.3, , ,7.8,MW, , , , , , ,ISCGEM782010,ISCGEM,ISCGEM,ISCGEM,Automatic
+11/12/1974,5:59:51,-33.154,-70.623,Valparaiso,Earthquake,90, , ,5.5,MB, , , , , , ,USP00008RX,US,US,US,Reviewed
+7/15/2011,12:01:12,36.128,139.85,Hitachi,Earthquake,88.7,3.2,457,5.5,MWC, , ,42.1, , ,0.76,USP000J4YW,US,US,GCMT,Reviewed
+9/16/2014,3:28:30,36.0873,139.8502,Hitachi,Earthquake,49.94,2.3, ,5.5,MWW, , ,32,0.31,4.6,0.71,USB000SCUR,US,US,US,Reviewed
+4/9/1969,12:57:25,36.825,139.853,Hitachi,Earthquake,110.4, , ,5.7,MW, , , , , , ,ISCGEM809699,ISCGEM,ISCGEM,ISCGEM,Automatic
+10/6/2004,14:40:40,35.95,139.919,Hitachi,Earthquake,64, ,405,5.8,MWC, , ,81.3, , ,0.76,USP000D5W4,US,US,HRV,Reviewed
+4/6/1965,5:31:59,36.083,139.968,Hitachi,Earthquake,50, , ,5.7,MW, , , , , , ,ISCGEM857506,ISCGEM,ISCGEM,ISCGEM,Automatic
+11/9/2013,22:37:50,35.9187,139.9684,Hitachi,Earthquake,64.31,3, ,5.6,MWW, , ,41,0.671, ,1.04,USB000KVCA,US,US,US,Reviewed
+10/4/1985,12:25:52,35.816,140.093,Hitachi,Earthquake,84.5,1.7, ,5.9,MW, , , , , ,1,USP0002KF6,US,US,NC,Reviewed
+3/19/2011,9:56:48,36.796,140.268,Hitachi,Earthquake,6, ,551,5.7,MWW, , ,20, , ,0.74,USP000HXX5,US,US,US,Reviewed
+4/11/2011,11:42:35,36.98,140.356,Hitachi,Earthquake,10, ,465,5.5,MWR, , ,31.6, , ,0.75,USP000HZRB,US,US,US,Reviewed
+4/25/1989,17:18:38,35.842,140.361,Hitachi,Earthquake,71.2,2.2, ,5.5,MB, ,73, , , ,0.9,USP0003UDM,US,US,US,Reviewed
+4/12/2011,5:07:42,37.107,140.368,Hitachi,Earthquake,11, ,515,5.9,MWW, , ,25.2, , ,0.77,USP000HZT4,US,US,US,Reviewed
+4/11/2011,8:16:13,37.001,140.401,Hitachi,Earthquake,11, ,586,6.6,MWW, , ,10.1, , ,0.78,USP000HZQ8,US,US,US,Reviewed
+12/28/2016,12:38:51,36.9179,140.4262,Hitachi,Earthquake,10,1.8, ,5.9,MWW, , ,91,0.992,4.8,1.52,US10007NAF,US,US,US,Reviewed
+3/6/1982,23:14:36,36.441,140.452,Hitachi,Earthquake,67.6,1.6, ,5.6,MB, ,68, , , ,0.8,USP0001JZX,US,US,US,Reviewed
+4/24/2012,20:22:10,35.622,140.472,Hitachi,Earthquake,54.3,4,507,5.5,MWB, , ,17.4, , ,0.79,USP000JJHZ,US,US,US,Reviewed
+10/1/1973,14:16:23,35.716,140.561,Hitachi,Earthquake,56, , ,5.6,MB, , , , , , ,USP00003MT,US,US,US,Reviewed
+3/22/2011,22:35:01,37.111,140.58,Hitachi,Earthquake,37.5,4.9,377,5.5,MB, ,247,39.4, , ,0.74,USP000HYB4,US,US,US,Reviewed
+3/22/2011,22:12:32,37.065,140.638,Hitachi,Earthquake,18,4.4,378,5.5,MWB, , ,32, , ,1.24,USP000HYB1,US,US,US,Reviewed
+12/21/2013,1:34:14,35.6065,140.6497,Hitachi,Earthquake,35.36,3.9, ,5.5,MWB,0.06, ,42,0.405, ,0.75,USC000LPAH,US,US,US,Reviewed
+12/14/2013,4:06:15,35.6544,140.6546,Hitachi,Earthquake,42,1.8, ,5.5,MWB,0.043, ,40,0.443, ,0.84,USC000LKGY,US,US,US,Reviewed
+3/11/2011,19:24:25,35.685,140.658,Hitachi,Earthquake,2.2,8.1,419,5.5,MB, ,275,28.8, , ,1.02,USP000HW1J,US,US,US,Reviewed
+3/22/2011,22:13:57,37.014,140.679,Hitachi,Earthquake,40.7,7.6,81,5.5,MB, ,27,113.5, , ,0.82,USP000HYB2,US,US,US,Reviewed
+3/14/2012,12:05:05,35.687,140.695,Hitachi,Earthquake,10, ,476,6,MWC, , ,20.2, , ,0.74,USP000JG80,US,US,GCMT,Reviewed
+3/16/2011,3:52:03,35.747,140.71,Hitachi,Earthquake,10, ,434,5.7,MWW, , ,23.9, , ,0.82,USP000HXF1,US,US,US,Reviewed
+5/13/1969,14:19:43,36.4,140.736,Hitachi,Earthquake,50, , ,5.6,MW, , , , , , ,ISCGEM808891,ISCGEM,ISCGEM,ISCGEM,Automatic
+9/15/1967,0:28:39,35.607,140.738,Hitachi,Earthquake,45, , ,5.8,MW, , , , , , ,ISCGEM831273,ISCGEM,ISCGEM,ISCGEM,Automatic
+3/11/2011,14:00:39,36.123,140.761,Hitachi,Earthquake,51.3,4.5,339,5.5,MB, ,203,29.9, , ,1.01,USP000HVWZ,US,US,US,Reviewed
+4/9/1998,8:45:41,36.92,140.824,Hitachi,Earthquake,110.6,4.6, ,5.5,MWC, , , , , ,0.72,USP0008JSU,US,US,HRV,Reviewed
+10/19/2005,11:44:43,36.405,140.839,Hitachi,Earthquake,32, ,527,6.3,MWB, , ,21.4, , ,0.8,USP000E287,US,US,US,Reviewed
+5/20/2011,0:46:17,35.761,140.843,Hitachi,Earthquake,29, ,474,5.8,MWW, , ,23.6, , ,1,USP000J1V8,US,US,US,Reviewed
+3/11/2011,8:10:29,36.287,140.852,Hitachi,Earthquake,19.5,14.1,158,5.6,MB, ,116,112.9, , ,0.83,USP000HVR9,US,US,US,Reviewed
+7/7/2011,18:35:41,37.125,140.869,Hitachi,Earthquake,35, ,503,5.5,MWW, , ,22.9, , ,0.76,USP000J4B1,US,US,US,Reviewed
+3/11/2011,6:57:17,35.712,140.875,Hitachi,Earthquake,47.5,4.8,368,6,MB, ,254,36, , ,0.83,USP000HVQ3,US,US,US,Reviewed
+3/11/2011,19:08:39,36.264,140.884,Hitachi,Earthquake,9.1,14.3,88,5.5,MB, ,17,62.9, , ,1.02,USP000HW1A,US,US,US,Reviewed
+8/11/2011,18:22:05,37.034,140.893,Hitachi,Earthquake,44, ,532,5.8,MWW, , ,24.3, , ,0.77,USP000J6AT,US,US,US,Reviewed
+3/14/2011,1:02:39,36.408,140.894,Hitachi,Earthquake,11, ,417,5.5,MWB, , ,30.7, , ,0.8,USP000HX1E,US,US,US,Reviewed
+9/2/1981,9:24:46,35.707,140.898,Hitachi,Earthquake,57.6,3.1, ,5.5,MB, ,78, , , ,0.9,USP0001FMQ,US,US,US,Reviewed
+6/3/2011,16:00:15,37.067,140.912,Hitachi,Earthquake,17, ,384,5.5,MWW, , ,47.7, , ,0.87,USP000J2ND,US,US,US,Reviewed
+5/11/1997,22:59:38,37.091,140.914,Hitachi,Earthquake,48.8, , ,5.9,MWC, , , , , ,0.85,USP000824W,US,US,HRV,Reviewed
+2/11/1990,17:46:06,36.331,140.916,Hitachi,Earthquake,46.4, , ,5.7,MW, , , , , ,0.9,USP00045BG,US,US,HRV,Reviewed
+12/8/1989,17:23:30,36.552,140.917,Hitachi,Earthquake,46.7, , ,5.6,MW, , , , , ,0.9,USP00042VU,US,US,HRV,Reviewed
+10/22/2005,13:12:48,37.148,140.931,Hitachi,Earthquake,53.2, ,377,5.5,MWC, , ,45.4, , ,0.73,USP000E2HQ,US,US,HRV,Reviewed
+3/11/2011,11:21:03,35.684,140.933,Hitachi,Earthquake,35, ,342,5.7,MB, ,183,23.7, , ,0.86,USP000HVUG,US,US,US,Reviewed
+12/4/2000,16:47:38,35.748,140.948,Hitachi,Earthquake,59.8,8.1,208,5.7,MWC, , , , , ,0.97,USP000A5GK,US,US,HRV,Reviewed
+2/12/2002,13:44:37,36.588,140.949,Hitachi,Earthquake,45, ,342,5.6,MWC, , , , , ,0.68,USP000AYAQ,US,US,HRV,Reviewed
+7/20/1973,8:12:53,36.406,140.951,Hitachi,Earthquake,46, , ,5.8,MB, , , , , , ,USP00002SB,US,US,US,Reviewed
+7/30/2011,18:53:51,36.942,140.955,Hitachi,Earthquake,38, ,701,6.3,MWW, , ,15.6, , ,0.81,USP000J5RK,US,US,US,Reviewed
+4/1/2012,14:04:25,37.116,140.957,Hitachi,Earthquake,48, ,505,5.7,MWB, , ,18.4, , ,0.71,USP000JH3K,US,US,US,Reviewed
+3/11/2011,8:44:00,36.122,140.966,Hitachi,Earthquake,47.3,11.9,115,5.6,MB, ,90,113.8, , ,1.34,USP000HVRP,US,US,US,Reviewed
+4/29/2013,13:01:45,35.702,140.979,Hitachi,Earthquake,35, ,424,5.6,MWW, , ,42.2, , ,0.83,USB000GHG0,US,US,US,Reviewed
+7/20/2000,18:39:19,36.51,140.983,Hitachi,Earthquake,47.1, ,480,6,MWC, , , , , ,0.68,USP0009WVY,US,US,HRV,Reviewed
+3/11/2011,8:35:22,36.033,140.984,Hitachi,Earthquake,19.7,9.1,231,5.6,MB, ,140,31.8, , ,0.71,USP000HVRJ,US,US,US,Reviewed
+3/11/2011,8:40:56,37.447,140.984,Hitachi,Earthquake,39.5,4.3,301,5.9,MB, ,209,44.3, , ,0.68,USP000HVRN,US,US,US,Reviewed
+6/13/1971,4:05:52,36.294,140.986,Hitachi,Earthquake,50.8, , ,5.7,MW, , , , , , ,ISCGEM783413,ISCGEM,ISCGEM,ISCGEM,Automatic
+12/16/1977,15:10:28,36.619,140.989,Hitachi,Earthquake,46, , ,5.6,MB, , , , , , ,USP0000S3R,US,US,US,Reviewed
+11/15/1974,23:32:42,35.767,140.991,Hitachi,Earthquake,36, , ,5.8,MB, , , , , , ,USP00008TD,US,US,US,Reviewed
+8/14/1975,18:09:28,37.103,141.007,Hitachi,Earthquake,52, , ,5.5,MB, , , , , , ,USP0000CFS,US,US,US,Reviewed
+4/3/2004,23:02:01,36.428,141.008,Hitachi,Earthquake,31, ,528,6,MWC, , ,39.3, , ,0.74,USP000CRMC,US,US,HRV,Reviewed
+10/13/1986,21:17:51,37.102,141.011,Hitachi,Earthquake,65, , ,5.6,MW, , , , , ,0.9,USP0002YXF,US,US,HRV,Reviewed
+8/6/1991,14:49:31,35.725,141.044,Hitachi,Earthquake,28.5, , ,6,MWB, , , , , ,0.9,USP0004V27,US,US,US,Reviewed
+2/19/1997,20:21:48,37.403,141.065,Hitachi,Earthquake,84.1, , ,5.5,MWC, , , , , ,0.91,USP0007XGQ,US,US,HRV,Reviewed
+10/20/2002,16:06:01,36.353,141.071,Hitachi,Earthquake,41.5, ,287,5.5,MWC, , , , , ,0.74,USP000BEXD,US,US,HRV,Reviewed
+1/12/2012,3:20:50,36.994,141.071,Hitachi,Earthquake,16, ,614,5.5,MWW, , ,15.3, , ,0.77,USP000JDCR,US,US,US,Reviewed
+8/5/1990,3:36:22,36.31,141.072,Hitachi,Earthquake,26.6, , ,6.1,MW, , , , , ,0.9,USP0004CZA,US,US,HRV,Reviewed
+11/14/2003,18:43:51,36.396,141.072,Hitachi,Earthquake,41.1, ,504,5.7,MWC, , ,97.4, , ,0.76,USP000CCVQ,US,US,HRV,Reviewed
+3/23/1998,9:37:09,36.317,141.075,Hitachi,Earthquake,41.8, , ,5.5,MWC, , , , , ,0.77,USP0008HWC,US,US,HRV,Reviewed
+3/11/2011,6:35:21,35.806,141.1,Hitachi,Earthquake,10.3,14.5,90,5.8,MB, ,45,75.4, , ,0.7,USP000HVPM,US,US,US,Reviewed
+7/8/1974,5:45:37,36.414,141.104,Hitachi,Earthquake,35, , ,6,MS, , , , , , ,USP000071D,US,US,US,Reviewed
+3/11/2011,6:15:40,36.281,141.111,Hitachi,Earthquake,42.6,9.6,163,7.9,MWC, , ,48.4, , ,1.44,USP000HVPA,US,US,US,Reviewed
+6/15/2014,20:14:51,37.0961,141.1141,Hitachi,Earthquake,45,1.9, ,5.6,MWW, , ,58,2.395, ,0.83,USC000RFV0,US,US,US,Reviewed
+7/1/1983,22:03:42,36.935,141.115,Hitachi,Earthquake,51.7, , ,5.5,MB, ,63, , , ,1,USP0001WH9,US,US,US,Reviewed
+4/3/1966,4:43:39,36.617,141.121,Hitachi,Earthquake,48.5, , ,5.7,MW, , , , , , ,ISCGEM848041,ISCGEM,ISCGEM,ISCGEM,Automatic
+6/1/1992,13:51:22,36.659,141.122,Hitachi,Earthquake,53,4.4, ,5.7,MW, , , , , ,1,USP00058HH,US,US,HRV,Reviewed
+2/12/1986,2:59:30,36.384,141.128,Hitachi,Earthquake,30, , ,6.2,MW, , , , , ,1.1,USP0002QXJ,US,US,HRV,Reviewed
+1/31/2009,21:51:52,36.719,141.148,Hitachi,Earthquake,34, ,352,5.7,MWB, , ,31.6, , ,0.78,USP000GTAZ,US,US,US,Reviewed
+4/13/2012,10:10:01,36.988,141.152,Hitachi,Earthquake,11, ,521,5.7,MWW, , ,12.9, , ,0.78,USP000JHUS,US,US,US,Reviewed
+3/12/2011,13:15:42,37.249,141.159,Hitachi,Earthquake,38, ,463,6.1,MWW, , ,17.8, , ,0.84,USP000HWFV,US,US,US,Reviewed
+3/11/2011,11:46:42,36.004,141.171,Hitachi,Earthquake,17.7,8.7,97,5.8,MB, ,23,60.2, , ,0.64,USP000HVUX,US,US,US,Reviewed
+11/28/1986,22:29:35,36.345,141.174,Hitachi,Earthquake,41.4, , ,5.8,MW, , , , , ,1.1,USP00030FM,US,US,HRV,Reviewed
+3/17/2011,12:54:53,36.757,141.202,Hitachi,Earthquake,29, ,289,5.8,MWW, , ,31.8, , ,0.75,USP000HXNY,US,US,US,Reviewed
+12/27/1966,1:22:18,37.126,141.202,Hitachi,Earthquake,55.3, , ,5.6,MW, , , , , , ,ISCGEM841004,ISCGEM,ISCGEM,ISCGEM,Automatic
+7/11/1979,1:58:22,36.612,141.215,Hitachi,Earthquake,42, , ,5.8,MS, , , , , , ,USP00011TD,US,US,US,Reviewed
+1/17/1984,11:13:40,36.441,141.227,Hitachi,Earthquake,39.5, , ,5.6,MW, , , , , ,1.1,USP00021AX,US,US,HRV,Reviewed
+11/14/1965,5:54:13,36.514,141.229,Hitachi,Earthquake,40, , ,5.7,MW, , , , , , ,ISCGEM852431,ISCGEM,ISCGEM,ISCGEM,Automatic
+1/6/1971,6:04:22,36.374,141.231,Hitachi,Earthquake,35, , ,5.6,MW, , , , , , ,ISCGEM787945,ISCGEM,ISCGEM,ISCGEM,Automatic
+1/17/1984,15:31:56,36.439,141.269,Hitachi,Earthquake,41.7, , ,5.7,MW, , , , , ,1,USP00021B1,US,US,HRV,Reviewed
+10/6/1976,13:38:42,37.092,141.271,Hitachi,Earthquake,81, , ,5.6,MB, , , , , , ,USP0000JSH,US,US,US,Reviewed
+11/19/1967,12:07:00,36.44,141.272,Hitachi,Earthquake,35, , ,5.8,MW, , , , , , ,ISCGEM829507,ISCGEM,ISCGEM,ISCGEM,Automatic
+9/24/1987,4:55:21,36.6,141.301,Hitachi,Earthquake,42.1, , ,5.9,MW, , , , , ,1.1,USP00038NR,US,US,HRV,Reviewed
+10/16/2004,18:54:44,36.237,141.305,Hitachi,Earthquake,47,5.6,317,5.8,MWB, , ,101, , ,0.79,USP000D6GU,US,US,US,Reviewed
+11/23/2016,21:23:37,37.2143,141.3209,Hitachi,Earthquake,9,1.7, ,5.9,MWW, , ,28,0.778,4.7,0.82,US10007BWB,US,US,US,Reviewed
+9/15/2011,8:00:10,36.256,141.338,Hitachi,Earthquake,28, ,403,6.1,MWW, , ,63.5, , ,0.81,USP000J82K,US,US,US,Reviewed
+1/9/1995,18:00:18,35.88,141.343,Hitachi,Earthquake,33.3, , ,6,MW, , , , , ,0.9,USP0006R3K,US,US,HRV,Reviewed
+3/12/2011,3:11:58,35.952,141.344,Hitachi,Earthquake,16.7,8.2,420,5.9,MWC, , ,20.6, , ,0.74,USP000HW8U,US,US,GCMT,Reviewed
+9/17/1965,16:21:20,36.27,141.361,Hitachi,Earthquake,35, , ,6.8,MW, , , , , , ,ISCGEM853920,ISCGEM,ISCGEM,ISCGEM,Automatic
+8/7/2005,15:06:45,36.326,141.367,Hitachi,Earthquake,39.2, ,364,5.5,MWC, , ,30.8, , ,0.71,USP000DWWD,US,US,HRV,Reviewed
+2/14/2012,6:22:01,36.214,141.386,Hitachi,Earthquake,28, ,458,5.8,MWW, , ,30, , ,0.77,USP000JEX9,US,US,US,Reviewed
+2/14/2012,3:27:50,36.193,141.402,Hitachi,Earthquake,30.2,3.4,356,5.5,MWC, , ,69.4, , ,0.93,USP000JEX0,US,US,GCMT,Reviewed
+3/11/2011,14:56:12,35.96,141.403,Hitachi,Earthquake,10.2,12.1,409,5.8,MB, ,252,30.1, , ,1.16,USP000HVXS,US,US,US,Reviewed
+3/22/2011,12:04:09,36.289,141.404,Hitachi,Earthquake,45,5.4,242,5.7,MWC, , ,69.6, , ,0.84,USP000HY8X,US,US,GCMT,Reviewed
+8/19/2000,12:41:28,36.244,141.42,Hitachi,Earthquake,33, ,252,5.5,MWC, , , , , ,0.87,USP0009YSH,US,US,HRV,Reviewed
+2/3/2006,4:37:36,36.156,141.449,Hitachi,Earthquake,28, ,346,5.7,MWB, , ,31.6, , ,0.95,USP000E9CG,US,US,US,Reviewed
+9/22/1965,22:08:01,36.395,141.46,Hitachi,Earthquake,35, , ,6.3,MW, , , , , , ,ISCGEM854045,ISCGEM,ISCGEM,ISCGEM,Automatic
+4/16/1987,19:23:26,37.065,141.473,Hitachi,Earthquake,54.9,2.7, ,6.1,MW, , , , , ,1,USP000347A,US,US,HRV,Reviewed
+8/23/1982,16:40:19,36.354,141.484,Hitachi,Earthquake,36, , ,5.6,MW, , , , , ,1,USP0001P79,US,US,NC,Reviewed
+3/11/2011,8:12:07,36.569,141.486,Hitachi,Earthquake,39.6,3.5,510,6.2,MB, ,299,20.4, , ,0.72,USP000HVRA,US,US,US,Reviewed
+4/6/1994,5:19:54,36.165,141.505,Hitachi,Earthquake,36.8, , ,5.5,MW, , , , , ,1,USP0006AQA,US,US,HRV,Reviewed
+5/7/2008,16:45:19,36.164,141.526,Hitachi,Earthquake,27, ,519,6.9,MWC, , ,21.1, , ,0.78,USP000G5RX,US,US,GCMT,Reviewed
+3/11/2011,11:56:13,36.267,141.527,Hitachi,Earthquake,23.1,7.7,173,5.5,MB, ,28,62.3, , ,0.72,USP000HVV2,US,US,US,Reviewed
+9/17/1965,15:18:36,36.245,141.53,Hitachi,Earthquake,35, , ,5.9,MW, , , , , , ,ISCGEM853917,ISCGEM,ISCGEM,ISCGEM,Automatic
+9/17/1965,14:22:38,36.269,141.533,Hitachi,Earthquake,35, , ,5.8,MW, , , , , , ,ISCGEM853914,ISCGEM,ISCGEM,ISCGEM,Automatic
+3/11/2011,15:07:40,36.332,141.54,Hitachi,Earthquake,15.1,12.2,223,5.5,MB, ,111,49.1, , ,0.91,USP000HVXX,US,US,US,Reviewed
+5/7/2008,16:02:03,36.178,141.545,Hitachi,Earthquake,19, ,431,6.2,MWC, , ,25.6, , ,0.9,USP000G5RG,US,US,US,Reviewed
+8/8/1968,4:55:10,36.363,141.587,Hitachi,Earthquake,37.6, , ,5.8,MW, , , , , , ,ISCGEM817774,ISCGEM,ISCGEM,ISCGEM,Automatic
+7/6/2011,15:14:59,36.372,141.618,Hitachi,Earthquake,10, ,427,5.7,MWW, , ,23.4, , ,0.84,USP000J48B,US,US,US,Reviewed
